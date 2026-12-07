@@ -1,7 +1,10 @@
 name: Ejecutar todos los workflows
 
 on:
-  workflow_dispatch:
+  schedule:
+    - cron: '59 5 * * *'  # Ejecuta a las 5:55 AM cada día.
+    - cron: '22 17 * * *' # Ejecuta a las 6:55 PM cada día.
+  workflow_dispatch: # Permite ejecutar manualmente el flujo de trabajo.
 
 permissions:
   actions: write
@@ -30,7 +33,10 @@ jobs:
               --json name,path,state \
               --jq '.[]
                 | select(.state == "active")
+                | select(.path != ".github/workflows/Borrar.xmls.raiz.directorio.yml")
                 | select(.path != ".github/workflows/ejecutar-todos.yml")
+                | select(.path != ".github/workflows/lanzar.todos.corregido.yml")
+                | select(.path != ".github/workflows/fusionar_epg.yml")
                 | select(.path != ".github/workflows/miEPG.yml")
                 | .path'
           )
@@ -66,11 +72,32 @@ jobs:
             else
               echo "ERROR al lanzar: $workflow"
             fi
-
           done <<< "$workflows"
 
           echo "=================================================="
-          echo "Lanzando miEPG.yml (siempre el último)"
+          echo "Lanzando penúltimo workflow: fusionar_epg.yml"
+
+          gh workflow run ".github/workflows/fusionar_epg.yml" \
+            --repo "$GH_REPO" \
+            --ref main
+
+          sleep 5
+
+          run_id=$(
+            gh run list \
+              --repo "$GH_REPO" \
+              --workflow "fusionar_epg.yml" \
+              --limit 1 \
+              --json databaseId \
+              --jq '.[0].databaseId'
+          )
+
+          gh run watch "$run_id" \
+            --repo "$GH_REPO" \
+            || true
+
+          echo "=================================================="
+          echo "Lanzando último workflow: miEPG.yml"
 
           gh workflow run ".github/workflows/miEPG.yml" \
             --repo "$GH_REPO" \
@@ -91,4 +118,5 @@ jobs:
             --repo "$GH_REPO" \
             || true
 
+          echo "=================================================="
           echo "Proceso completo."
