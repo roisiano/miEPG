@@ -5,35 +5,49 @@ on:
     #- cron: '59 5 * * *'  # Ejecuta a las 5:55 AM cada día.
     #- cron: '22 17 * * *' # Ejecuta a las 6:55 PM cada día.
   workflow_dispatch: # Permite ejecutar manualmente el flujo de trabajo.
+
 permissions:
-   contents: write
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-    - name: Checkout del repositorio
-      uses: actions/checkout@v4
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
 
-    - name: Dar permisos de ejecución al script
-      run: |
-        chmod +x .github/workflows/EPG_script.sh
-    - name: Ejecutar script
-      run: .github/workflows/EPG_script.sh
+      - name: Dar permisos de ejecución al script
+        run: |
+          chmod +x .github/workflows/EPG_script.sh
 
-    - name: Configurar identidad de Git
-      run: |
-        git config user.name "GitHub Actions"
-        git config user.email "actions@github.com"
-    - name: Hacer pull de los cambios remotos
-      run: git pull origin main
-        
-    - name: Subir archivos 
-      run: |
-        git add .
-        git commit -m "Nuevo miEPG.xml"
-        git push
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Ejecutar script
+        run: .github/workflows/EPG_script.sh
 
+      - name: Configurar Python para corrección de miEPG.xml
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
+      - name: Corregir y validar miEPG.xml
+        run: python .github/workflows/clean_epg.py
+
+      - name: Configurar identidad de Git
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+
+      - name: Hacer pull de los cambios remotos
+        run: git pull --rebase --autostash origin main
+
+      - name: Subir archivos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git add .
+          if ! git diff --staged --quiet; then
+            git commit -m "Nuevo miEPG.xml (limpio y validado)"
+            git push
+          else
+            echo "No hay cambios para subir."
+          fi
