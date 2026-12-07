@@ -1,9 +1,9 @@
 name: EPG TDT corregido
 
 on:
-  schedule:
-    - cron: '55 4 * * *'
-    - cron: '55 16 * * *'
+  #schedule:
+    #- cron: '55 4 * * *'
+    #- cron: '55 16 * * *'
   workflow_dispatch:
 
 permissions:
