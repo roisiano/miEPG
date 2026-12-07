@@ -41,6 +41,7 @@ jobs:
                 | select(.path != ".github/workflows/lanzar.todos.corregido.yml")
                 | select(.path != ".github/workflows/fusionar_epg.yml")
                 | select(.path != ".github/workflows/miEPG.yml")
+                | select(.path != ".github/workflows/validar_epg.yml")
                 | .path'
           )
 
@@ -139,7 +140,7 @@ jobs:
 
           echo
           echo "=================================================="
-          echo "Lanzando ÚLTIMO: miEPG.yml"
+          echo "Lanzando: miEPG.yml"
           echo "=================================================="
 
           gh workflow run ".github/workflows/miEPG.yml" \
@@ -171,6 +172,51 @@ jobs:
             --repo "$GH_REPO" \
             --log \
             || true
+
+          echo
+          echo "=================================================="
+          echo "Lanzando ÚLTIMO: validar_epg.yml"
+          echo "=================================================="
+
+          gh workflow run ".github/workflows/validar_epg.yml" \
+            --repo "$GH_REPO" \
+            --ref main
+
+          sleep 5
+
+          validar_run_id=$(
+            gh run list \
+              --repo "$GH_REPO" \
+              --workflow "validar_epg.yml" \
+              --limit 1 \
+              --json databaseId \
+              --jq '.[0].databaseId'
+          )
+
+          echo "Run ID: $validar_run_id"
+          echo "URL: https://github.com/$GH_REPO/actions/runs/$validar_run_id"
+
+          gh run watch "$validar_run_id" \
+            --repo "$GH_REPO" \
+            || true
+
+          echo
+          echo "---------------- LOGS DE validar_epg.yml ----------------"
+
+          gh run view "$validar_run_id" \
+            --repo "$GH_REPO" \
+            --log \
+            || true
+
+          validar_conclusion=$(
+            gh run view "$validar_run_id" \
+              --repo "$GH_REPO" \
+              --json conclusion \
+              --jq '.conclusion'
+          )
+
+          echo
+          echo "Resultado final de validar_epg.yml: $validar_conclusion"
 
           echo
           echo "=================================================="
