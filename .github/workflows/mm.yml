@@ -2,8 +2,8 @@ name: Descargar y subir EPG
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '25 2 * * *'  # Ejecuta todos los días a las 6:00 UTC
+  #schedule:
+    #- cron: '25 2 * * *'  # Ejecuta todos los días a las 6:00 UTC
 
 jobs:
   sync-epg:
