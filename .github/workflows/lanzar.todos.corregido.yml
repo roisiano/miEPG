@@ -1,0 +1,94 @@
+name: Ejecutar todos los workflows
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  ejecutar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Lanzar workflows secuencialmente
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -u
+
+          echo "Buscando workflows..."
+
+          workflows=$(
+            gh workflow list \
+              --repo "$GH_REPO" \
+              --all \
+              --limit 200 \
+              --json name,path,state \
+              --jq '.[]
+                | select(.state == "active")
+                | select(.path != ".github/workflows/ejecutar-todos.yml")
+                | select(.path != ".github/workflows/miEPG.yml")
+                | .path'
+          )
+
+          while IFS= read -r workflow; do
+            [ -n "$workflow" ] || continue
+
+            echo "=================================================="
+            echo "Lanzando: $workflow"
+
+            if gh workflow run "$workflow" \
+              --repo "$GH_REPO" \
+              --ref main; then
+
+              sleep 5
+
+              run_id=$(
+                gh run list \
+                  --repo "$GH_REPO" \
+                  --workflow "$workflow" \
+                  --limit 1 \
+                  --json databaseId \
+                  --jq '.[0].databaseId'
+              )
+
+              echo "Esperando a que termine (run: $run_id)..."
+
+              gh run watch "$run_id" \
+                --repo "$GH_REPO" \
+                || true
+
+              echo "Finalizado: $workflow"
+            else
+              echo "ERROR al lanzar: $workflow"
+            fi
+
+          done <<< "$workflows"
+
+          echo "=================================================="
+          echo "Lanzando miEPG.yml (siempre el último)"
+
+          gh workflow run ".github/workflows/miEPG.yml" \
+            --repo "$GH_REPO" \
+            --ref main
+
+          sleep 5
+
+          run_id=$(
+            gh run list \
+              --repo "$GH_REPO" \
+              --workflow "miEPG.yml" \
+              --limit 1 \
+              --json databaseId \
+              --jq '.[0].databaseId'
+          )
+
+          gh run watch "$run_id" \
+            --repo "$GH_REPO" \
+            || true
+
+          echo "Proceso completo."
