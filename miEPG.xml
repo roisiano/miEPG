@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 07/12/2026 10:00" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 07/12/2026 10:49" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="LaLiga TV BAR">
     <display-name>LaLiga TV BAR</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20BAR.png" />
@@ -664,6 +664,56 @@
     <display-name>Sport 2 (Slovakia)</display-name>
 <channel id="Sport2.sk"><display-name>Sport 2.sk</display-name><icon src="https://images.open-epg.com/23776833.png"/></channel>
 <channel id="SPORTHDLIVE.sk"><display-name>ŠPORT HD - LIVE.sk</display-name><icon src="https://images.open-epg.com/23776830.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 1 Croatia">
+    <display-name>Arena Sport 1 Croatia</display-name>
+<channel id="Arenasport1.hr"><display-name>Arenasport 1.hr</display-name><icon src="https://images.open-epg.com/7341855.png"/></channel>
+<channel id="Arenasport10.hr"><display-name>Arenasport 10.hr</display-name><icon src="https://images.open-epg.com/7341856.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 2 Croatia">
+    <display-name>Arena Sport 2 Croatia</display-name>
+<channel id="Arenasport2.hr"><display-name>Arenasport 2.hr</display-name><icon src="https://images.open-epg.com/7341857.png"/></channel>
+<channel id="Arenasport3.hr"><display-name>Arenasport 3.hr</display-name><icon src="https://images.open-epg.com/7341858.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 3 Croatia">
+    <display-name>Arena Sport 3 Croatia</display-name>
+<channel id="Arenasport3.hr"><display-name>Arenasport 3.hr</display-name><icon src="https://images.open-epg.com/7341858.png"/></channel>
+<channel id="Arenasport4.hr"><display-name>Arenasport 4.hr</display-name><icon src="https://images.open-epg.com/7341859.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 4 Croatia">
+    <display-name>Arena Sport 4 Croatia</display-name>
+<channel id="Arenasport4.hr"><display-name>Arenasport 4.hr</display-name><icon src="https://images.open-epg.com/7341859.png"/></channel>
+<channel id="Arenasport5.hr"><display-name>Arenasport 5.hr</display-name><icon src="https://images.open-epg.com/10766644.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 5 Croatia">
+    <display-name>Arena Sport 5 Croatia</display-name>
+<channel id="Arenasport5.hr"><display-name>Arenasport 5.hr</display-name><icon src="https://images.open-epg.com/10766644.png"/></channel>
+<channel id="Arenasport6.hr"><display-name>Arenasport 6.hr</display-name><icon src="https://images.open-epg.com/7341861.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 6 Croatia">
+    <display-name>Arena Sport 6 Croatia</display-name>
+<channel id="Arenasport6.hr"><display-name>Arenasport 6.hr</display-name><icon src="https://images.open-epg.com/7341861.png"/></channel>
+<channel id="Arenasport7.hr"><display-name>Arenasport 7.hr</display-name><icon src="https://images.open-epg.com/7341862.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 7 Croatia">
+    <display-name>Arena Sport 7 Croatia</display-name>
+<channel id="Arenasport7.hr"><display-name>Arenasport 7.hr</display-name><icon src="https://images.open-epg.com/7341862.png"/></channel>
+<channel id="Arenasport8.hr"><display-name>Arenasport 8.hr</display-name><icon src="https://images.open-epg.com/10766648.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 8 Croatia">
+    <display-name>Arena Sport 8 Croatia</display-name>
+<channel id="Arenasport8.hr"><display-name>Arenasport 8.hr</display-name><icon src="https://images.open-epg.com/10766648.png"/></channel>
+<channel id="Arenasport9.hr"><display-name>Arenasport 9.hr</display-name><icon src="https://images.open-epg.com/10766649.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 9 Croatia">
+    <display-name>Arena Sport 9 Croatia</display-name>
+<channel id="Arenasport9.hr"><display-name>Arenasport 9.hr</display-name><icon src="https://images.open-epg.com/10766649.png"/></channel>
+<channel id="ArenaSportMozaik.hr"><display-name>Arena Sport Mozaik.hr</display-name><icon src="https://images.open-epg.com/7055.png"/></channel>
+  </channel>
+  <channel id="Arena Sport 10 Croatia">
+    <display-name>Arena Sport 10 Croatia</display-name>
+<channel id="Arenasport10.hr"><display-name>Arenasport 10.hr</display-name><icon src="https://images.open-epg.com/7341856.png"/></channel>
+<channel id="Arenasport2.hr"><display-name>Arenasport 2.hr</display-name><icon src="https://images.open-epg.com/7341857.png"/></channel>
   </channel>
   <channel id="SPORT KLUB 1 Croatia">
     <display-name>SPORT KLUB 1 Croatia</display-name>
@@ -93656,6 +93706,1298 @@
 <programme start="20261209073000 +0000" stop="20261209094500 +0000" channel="Sport 2 (Slovakia)">
 <title>Lední hokej: Frölunda - Brynäs</title>
 <desc>Lední hokej: Frölunda - Brynäs</desc>
+</programme>
+<programme start="20261207000000 +0000" stop="20261207012000 +0000" channel="Arena Sport 1 Croatia">
+<title>LIGA PRVAKA: SAŽETAK, nogomet</title>
+<desc>LIGA PRVAKA: SAŽETAK, nogomet</desc>
+</programme>
+<programme start="20261207012000 +0000" stop="20261207040000 +0000" channel="Arena Sport 1 Croatia">
+<title>UŽIVO: NFL: PITTSBURGH - HOUSTON, američki nogomet</title>
+<desc>UŽIVO: NFL: PITTSBURGH - HOUSTON, američki nogomet</desc>
+</programme>
+<programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="Arena Sport 1 Croatia">
+<title>LIGA PRVAKA: SPORTING - MANCHESTER UNITED, nogomet</title>
+<desc>LIGA PRVAKA: SPORTING - MANCHESTER UNITED, nogomet</desc>
+</programme>
+<programme start="20261207060000 +0000" stop="20261207063000 +0000" channel="Arena Sport 1 Croatia">
+<title>Zviždaljka</title>
+<desc>Zviždaljka</desc>
+</programme>
+<programme start="20261207063000 +0000" stop="20261207070000 +0000" channel="Arena Sport 1 Croatia">
+<title>Red Bull For Reals, Od Formule 1 u pustinji do skateparka na nebu</title>
+<desc>Red Bull For Reals, Od Formule 1 u pustinji do skateparka na nebu</desc>
+</programme>
+<programme start="20261207070000 +0000" stop="20261207083000 +0000" channel="Arena Sport 1 Croatia">
+<title>ABA LIGA: IGOKEA - CIBONA, košarka</title>
+<desc>ABA LIGA: IGOKEA - CIBONA, košarka</desc>
+</programme>
+<programme start="20261207083000 +0000" stop="20261207100000 +0000" channel="Arena Sport 1 Croatia">
+<title>EUROPSKO PRVENSTVO Ž: ČEŠKA - HRVATSKA, rukomet</title>
+<desc>EUROPSKO PRVENSTVO Ž: ČEŠKA - HRVATSKA, rukomet</desc>
+</programme>
+<programme start="20261207100000 +0000" stop="20261207120000 +0000" channel="Arena Sport 1 Croatia">
+<title>FRANCUSKA LIGA: MARSEILLE - NICE, nogomet</title>
+<desc>FRANCUSKA LIGA: MARSEILLE - NICE, nogomet</desc>
+</programme>
+<programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="Arena Sport 1 Croatia">
+<title>PREMIER LEAGUE: TOTTENHAM - ARSENAL, nogomet</title>
+<desc>PREMIER LEAGUE: TOTTENHAM - ARSENAL, nogomet</desc>
+</programme>
+<programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="Arena Sport 1 Croatia">
+<title>TALIJANSKA LIGA: LAZIO - ATALANTA, nogomet</title>
+<desc>TALIJANSKA LIGA: LAZIO - ATALANTA, nogomet</desc>
+</programme>
+<programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="Arena Sport 1 Croatia">
+<title>FRANCUSKA LIGA: PREGLED KOLA</title>
+<desc>FRANCUSKA LIGA: PREGLED KOLA</desc>
+</programme>
+<programme start="20261207163000 +0000" stop="20261207173000 +0000" channel="Arena Sport 1 Croatia">
+<title>TALIJANSKA LIGA: PREGLED KOLA, studio</title>
+<desc>TALIJANSKA LIGA: PREGLED KOLA, studio</desc>
+</programme>
+<programme start="20261207173000 +0000" stop="20261207194500 +0000" channel="Arena Sport 1 Croatia">
+<title>UŽIVO: TALIJANSKA LIGA: VENEZIA - SASSUOLO, nogomet</title>
+<desc>UŽIVO: TALIJANSKA LIGA: VENEZIA - SASSUOLO, nogomet</desc>
+</programme>
+<programme start="20261207194500 +0000" stop="20261207220000 +0000" channel="Arena Sport 1 Croatia">
+<title>UŽIVO: TALIJANSKA LIGA: FIORENTINA - CAGLIARI, nogomet</title>
+<desc>UŽIVO: TALIJANSKA LIGA: FIORENTINA - CAGLIARI, nogomet</desc>
+</programme>
+<programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="Arena Sport 1 Croatia">
+<title>PREMIER LEAGUE: PREGLED KOLA, studio</title>
+<desc>PREMIER LEAGUE: PREGLED KOLA, studio</desc>
+</programme>
+<programme start="20261207230000 +0000" stop="20261208011500 +0000" channel="Arena Sport 1 Croatia">
+<title>NHL: NY ISLANDERS - COLORADO, hokej na ledu</title>
+<desc>NHL: NY ISLANDERS - COLORADO, hokej na ledu</desc>
+</programme>
+<programme start="20261208011500 +0000" stop="20261208040000 +0000" channel="Arena Sport 1 Croatia">
+<title>UŽIVO: NFL: SEATTLE - DALLAS, američki nogomet</title>
+<desc>UŽIVO: NFL: SEATTLE - DALLAS, američki nogomet</desc>
+</programme>
+<programme start="20261208040000 +0000" stop="20261208060000 +0000" channel="Arena Sport 1 Croatia">
+<title>LIGA PRVAKA: ARSENAL - BORUSSIA DORTMUND, nogomet</title>
+<desc>LIGA PRVAKA: ARSENAL - BORUSSIA DORTMUND, nogomet</desc>
+</programme>
+<programme start="20261208060000 +0000" stop="20261208063000 +0000" channel="Arena Sport 1 Croatia">
+<title>ARENA SPECIJAL, emisija, serija</title>
+<desc>ARENA SPECIJAL, emisija, serija</desc>
+</programme>
+<programme start="20261208063000 +0000" stop="20261208070000 +0000" channel="Arena Sport 1 Croatia">
+<title>Red Bull For Reals, Od utrka improviziranih bolida F1 do obaranja svjetskih rekorda</title>
+<desc>Red Bull For Reals, Od utrka improviziranih bolida F1 do obaranja svjetskih rekorda</desc>
+</programme>
+<programme start="20261208070000 +0000" stop="20261208083000 +0000" channel="Arena Sport 1 Croatia">
+<title>ABA LIGA: Zadar - Mega, košarka</title>
+<desc>ABA LIGA: Zadar - Mega, košarka</desc>
+</programme>
+<programme start="20261208083000 +0000" stop="20261208100000 +0000" channel="Arena Sport 1 Croatia">
+<title>EUROPSKO PRVENSTVO Ž: ISLAND - MAĐARSKA, rukomet</title>
+<desc>EUROPSKO PRVENSTVO Ž: ISLAND - MAĐARSKA, rukomet</desc>
+</programme>
+<programme start="20261208100000 +0000" stop="20261208120000 +0000" channel="Arena Sport 1 Croatia">
+<title>FRANCUSKA LIGA: TOULOUSE - PSG, nogomet</title>
+<desc>FRANCUSKA LIGA: TOULOUSE - PSG, nogomet</desc>
+</programme>
+<programme start="20261208120000 +0000" stop="20261208140000 +0000" channel="Arena Sport 1 Croatia">
+<title>PREMIER LEAGUE: BRENTFORD - MANCHESTER CITY, nogomet</title>
+<desc>PREMIER LEAGUE: BRENTFORD - MANCHESTER CITY, nogomet</desc>
+</programme>
+<programme start="20261208140000 +0000" stop="20261208160000 +0000" channel="Arena Sport 1 Croatia">
+<title>TALIJANSKA LIGA: BOLOGNA - ROMA, nogomet</title>
+<desc>TALIJANSKA LIGA: BOLOGNA - ROMA, nogomet</desc>
+</programme>
+<programme start="20261208160000 +0000" stop="20261208170000 +0000" channel="Arena Sport 1 Croatia">
+<title>MAGAZIN EUROPA LIGE, emisija</title>
+<desc>MAGAZIN EUROPA LIGE, emisija</desc>
+</programme>
+<programme start="20261208170000 +0000" stop="20261208190000 +0000" channel="Arena Sport 1 Croatia">
+<title>UŽIVO: EUROPSKO PRVENSTVO Ž: AUSTRIJA - ČEŠKA, rukomet</title>
+<desc>UŽIVO: EUROPSKO PRVENSTVO Ž: AUSTRIJA - ČEŠKA, rukomet</desc>
+</programme>
+<programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="Arena Sport 1 Croatia">
+<title>UŽIVO: NOGOMET: LIGA PRVAKA, studio</title>
+<desc>UŽIVO: NOGOMET: LIGA PRVAKA, studio</desc>
+</programme>
+<programme start="20261208200000 +0000" stop="20261208220000 +0000" channel="Arena Sport 1 Croatia">
+<title>UŽIVO: LIGA PRVAKA: BARCELONA - MANCHESTER CITY, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: BARCELONA - MANCHESTER CITY, nogomet</desc>
+</programme>
+<programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Arena Sport 1 Croatia">
+<title>UŽIVO: NOGOMET: LIGA PRVAKA, studio</title>
+<desc>UŽIVO: NOGOMET: LIGA PRVAKA, studio</desc>
+</programme>
+<programme start="20261208230000 +0000" stop="20261209010000 +0000" channel="Arena Sport 1 Croatia">
+<title>LIGA PRVAKA: BAYERN - SLAVIA PRAG, nogomet</title>
+<desc>LIGA PRVAKA: BAYERN - SLAVIA PRAG, nogomet</desc>
+</programme>
+<programme start="20261209010000 +0000" stop="20261209040000 +0000" channel="Arena Sport 1 Croatia">
+<title>NFL: PITTSBURGH - HOUSTON, američki nogomet</title>
+<desc>NFL: PITTSBURGH - HOUSTON, američki nogomet</desc>
+</programme>
+<programme start="20261209040000 +0000" stop="20261209060000 +0000" channel="Arena Sport 1 Croatia">
+<title>LIGA PRVAKA: AEK - GALATASARAY, nogomet</title>
+<desc>LIGA PRVAKA: AEK - GALATASARAY, nogomet</desc>
+</programme>
+<programme start="20261209060000 +0000" stop="20261209063000 +0000" channel="Arena Sport 1 Croatia">
+<title>Sport bez granica</title>
+<desc>Sport bez granica</desc>
+</programme>
+<programme start="20261209063000 +0000" stop="20261209070000 +0000" channel="Arena Sport 1 Croatia">
+<title>Red Bull For Reals, Od ljudskog flipera do brzog klizanja brzinom od 93 km/h</title>
+<desc>Red Bull For Reals, Od ljudskog flipera do brzog klizanja brzinom od 93 km/h</desc>
+</programme>
+<programme start="20261209070000 +0000" stop="20261209083000 +0000" channel="Arena Sport 1 Croatia">
+<title>ABA LIGA: SLOVAN - BORAC, košarka</title>
+<desc>ABA LIGA: SLOVAN - BORAC, košarka</desc>
+</programme>
+<programme start="20261206212500 +0000" stop="20261207003000 +0000" channel="Arena Sport 2 Croatia">
+<title>UŽIVO: NFL: MINNESOTA - CAROLINA, američki nogomet</title>
+<desc>UŽIVO: NFL: MINNESOTA - CAROLINA, američki nogomet</desc>
+</programme>
+<programme start="20261207003000 +0000" stop="20261207010000 +0000" channel="Arena Sport 2 Croatia">
+<title>Zviždaljka</title>
+<desc>Zviždaljka</desc>
+</programme>
+<programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="Arena Sport 2 Croatia">
+<title>UŽIVO: ARGENTINSKA LIGA: ROSARIO - BOCA JUNIORS, nogomet</title>
+<desc>UŽIVO: ARGENTINSKA LIGA: ROSARIO - BOCA JUNIORS, nogomet</desc>
+</programme>
+<programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="Arena Sport 2 Croatia">
+<title>SVJETSKO PRVENSTVO: ŠVICARSKA - NORVEŠKA, hokej na ledu</title>
+<desc>SVJETSKO PRVENSTVO: ŠVICARSKA - NORVEŠKA, hokej na ledu</desc>
+</programme>
+<programme start="20261207050000 +0000" stop="20261207060000 +0000" channel="Arena Sport 2 Croatia">
+<title>EUROPA LIGA: SAŽETAK, nogomet</title>
+<desc>EUROPA LIGA: SAŽETAK, nogomet</desc>
+</programme>
+<programme start="20261207060000 +0000" stop="20261207080000 +0000" channel="Arena Sport 2 Croatia">
+<title>PREMIER LEAGUE: MANCHESTER UNITED - COVENTRY, nogomet</title>
+<desc>PREMIER LEAGUE: MANCHESTER UNITED - COVENTRY, nogomet</desc>
+</programme>
+<programme start="20261207080000 +0000" stop="20261207100000 +0000" channel="Arena Sport 2 Croatia">
+<title>DIJAMANTNA LIGA: MONACO, atletika</title>
+<desc>DIJAMANTNA LIGA: MONACO, atletika</desc>
+</programme>
+<programme start="20261207100000 +0000" stop="20261207120000 +0000" channel="Arena Sport 2 Croatia">
+<title>TALIJANSKA LIGA: FROSINONE - INTER, nogomet</title>
+<desc>TALIJANSKA LIGA: FROSINONE - INTER, nogomet</desc>
+</programme>
+<programme start="20261207120000 +0000" stop="20261207150000 +0000" channel="Arena Sport 2 Croatia">
+<title>NFL: LA RAMS - KANSAS CITY, američki nogomet</title>
+<desc>NFL: LA RAMS - KANSAS CITY, američki nogomet</desc>
+</programme>
+<programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="Arena Sport 2 Croatia">
+<title>UŽIVO: RUMUNJSKA LIGA: SEPSI - CORVINUL, nogomet</title>
+<desc>UŽIVO: RUMUNJSKA LIGA: SEPSI - CORVINUL, nogomet</desc>
+</programme>
+<programme start="20261207170000 +0000" stop="20261207173000 +0000" channel="Arena Sport 2 Croatia">
+<title>PL STORIES, emisija</title>
+<desc>PL STORIES, emisija</desc>
+</programme>
+<programme start="20261207173000 +0000" stop="20261207180000 +0000" channel="Arena Sport 2 Croatia">
+<title>ARENA SPECIJAL, emisija, serija</title>
+<desc>ARENA SPECIJAL, emisija, serija</desc>
+</programme>
+<programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="Arena Sport 2 Croatia">
+<title>UŽIVO: ABA LIGA: Zadar - Mega, košarka</title>
+<desc>UŽIVO: ABA LIGA: Zadar - Mega, košarka</desc>
+</programme>
+<programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="Arena Sport 2 Croatia">
+<title>FRANCUSKA LIGA: TROYES - LYON, nogomet</title>
+<desc>FRANCUSKA LIGA: TROYES - LYON, nogomet</desc>
+</programme>
+<programme start="20261207220000 +0000" stop="20261208000000 +0000" channel="Arena Sport 2 Croatia">
+<title>ARGENTINSKA LIGA: TBD, nogomet</title>
+<desc>ARGENTINSKA LIGA: TBD, nogomet</desc>
+</programme>
+<programme start="20261208000000 +0000" stop="20261208013000 +0000" channel="Arena Sport 2 Croatia">
+<title>EUROPSKO PRVENSTVO Ž: ČEŠKA - HRVATSKA, rukomet</title>
+<desc>EUROPSKO PRVENSTVO Ž: ČEŠKA - HRVATSKA, rukomet</desc>
+</programme>
+<programme start="20261208013000 +0000" stop="20261208030000 +0000" channel="Arena Sport 2 Croatia">
+<title>LIGA PRVAKA: JADRAN HN - OLYMPIACOS, vaterpolo</title>
+<desc>LIGA PRVAKA: JADRAN HN - OLYMPIACOS, vaterpolo</desc>
+</programme>
+<programme start="20261208030000 +0000" stop="20261208050000 +0000" channel="Arena Sport 2 Croatia">
+<title>SVJETSKO PRVENSTVO: FINALE, hokej na ledu</title>
+<desc>SVJETSKO PRVENSTVO: FINALE, hokej na ledu</desc>
+</programme>
+<programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="Arena Sport 2 Croatia">
+<title>PREMIER LEAGUE: PREGLED KOLA, studio</title>
+<desc>PREMIER LEAGUE: PREGLED KOLA, studio</desc>
+</programme>
+<programme start="20261208060000 +0000" stop="20261208080000 +0000" channel="Arena Sport 2 Croatia">
+<title>PREMIER LEAGUE: TOTTENHAM - ARSENAL, nogomet</title>
+<desc>PREMIER LEAGUE: TOTTENHAM - ARSENAL, nogomet</desc>
+</programme>
+<programme start="20261208080000 +0000" stop="20261208100000 +0000" channel="Arena Sport 2 Croatia">
+<title>DIJAMANTNA LIGA: LAUSANNE, atletika</title>
+<desc>DIJAMANTNA LIGA: LAUSANNE, atletika</desc>
+</programme>
+<programme start="20261208100000 +0000" stop="20261208120000 +0000" channel="Arena Sport 2 Croatia">
+<title>TALIJANSKA LIGA: LAZIO - ATALANTA, nogomet</title>
+<desc>TALIJANSKA LIGA: LAZIO - ATALANTA, nogomet</desc>
+</programme>
+<programme start="20261208120000 +0000" stop="20261208150000 +0000" channel="Arena Sport 2 Croatia">
+<title>NFL: LA RAMS - KANSAS CITY, američki nogomet</title>
+<desc>NFL: LA RAMS - KANSAS CITY, američki nogomet</desc>
+</programme>
+<programme start="20261208150000 +0000" stop="20261208170000 +0000" channel="Arena Sport 2 Croatia">
+<title>ARGENTINSKA LIGA: ROSARIO - BOCA JUNIORS, nogomet</title>
+<desc>ARGENTINSKA LIGA: ROSARIO - BOCA JUNIORS, nogomet</desc>
+</programme>
+<programme start="20261208170000 +0000" stop="20261208190000 +0000" channel="Arena Sport 2 Croatia">
+<title>UŽIVO: ABA LIGA: SLOVAN - BORAC, košarka</title>
+<desc>UŽIVO: ABA LIGA: SLOVAN - BORAC, košarka</desc>
+</programme>
+<programme start="20261208190000 +0000" stop="20261208193000 +0000" channel="Arena Sport 2 Croatia">
+<title>Red Bull Moto Spy, Nova lica u superkrosu</title>
+<desc>Red Bull Moto Spy, Nova lica u superkrosu</desc>
+</programme>
+<programme start="20261208193000 +0000" stop="20261208213000 +0000" channel="Arena Sport 2 Croatia">
+<title>UŽIVO: EUROPSKO PRVENSTVO Ž: HRVATSKA - NIZOZEMSKA, rukomet</title>
+<desc>UŽIVO: EUROPSKO PRVENSTVO Ž: HRVATSKA - NIZOZEMSKA, rukomet</desc>
+</programme>
+<programme start="20261208213000 +0000" stop="20261208220000 +0000" channel="Arena Sport 2 Croatia">
+<title>CHAMPIONSHIP: PREGLED KOLA, nogomet</title>
+<desc>CHAMPIONSHIP: PREGLED KOLA, nogomet</desc>
+</programme>
+<programme start="20261208220000 +0000" stop="20261209000000 +0000" channel="Arena Sport 2 Croatia">
+<title>CHAMPIONSHIP: WEST HAM - MIDDLESBROUGH, nogomet</title>
+<desc>CHAMPIONSHIP: WEST HAM - MIDDLESBROUGH, nogomet</desc>
+</programme>
+<programme start="20261209000000 +0000" stop="20261209013000 +0000" channel="Arena Sport 2 Croatia">
+<title>EUROPSKO PRVENSTVO Ž: SLOVENIJA - CRNA GORA, rukomet</title>
+<desc>EUROPSKO PRVENSTVO Ž: SLOVENIJA - CRNA GORA, rukomet</desc>
+</programme>
+<programme start="20261209013000 +0000" stop="20261209030000 +0000" channel="Arena Sport 2 Croatia">
+<title>LIGA PRVAKA: MLADOST - NOVI BEOGRAD, vaterpolo</title>
+<desc>LIGA PRVAKA: MLADOST - NOVI BEOGRAD, vaterpolo</desc>
+</programme>
+<programme start="20261209030000 +0000" stop="20261209050000 +0000" channel="Arena Sport 2 Croatia">
+<title>SVJETSKO PRVENSTVO: FINALE, hokej na ledu</title>
+<desc>SVJETSKO PRVENSTVO: FINALE, hokej na ledu</desc>
+</programme>
+<programme start="20261209050000 +0000" stop="20261209060000 +0000" channel="Arena Sport 2 Croatia">
+<title>TALIJANSKA LIGA: PREGLED KOLA, studio</title>
+<desc>TALIJANSKA LIGA: PREGLED KOLA, studio</desc>
+</programme>
+<programme start="20261209060000 +0000" stop="20261209080000 +0000" channel="Arena Sport 2 Croatia">
+<title>PREMIER LEAGUE: BRENTFORD - MANCHESTER CITY, nogomet</title>
+<desc>PREMIER LEAGUE: BRENTFORD - MANCHESTER CITY, nogomet</desc>
+</programme>
+<programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="Arena Sport 3 Croatia">
+<title>FRANCUSKA LIGA: LILLE - AUXERRE, nogomet</title>
+<desc>FRANCUSKA LIGA: LILLE - AUXERRE, nogomet</desc>
+</programme>
+<programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="Arena Sport 3 Croatia">
+<title>PREMIER LEAGUE: PREGLED KOLA, studio</title>
+<desc>PREMIER LEAGUE: PREGLED KOLA, studio</desc>
+</programme>
+<programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="Arena Sport 3 Croatia">
+<title>EUROPSKO PRVENSTVO Ž: FINALE, odbojka</title>
+<desc>EUROPSKO PRVENSTVO Ž: FINALE, odbojka</desc>
+</programme>
+<programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="Arena Sport 3 Croatia">
+<title>KVALIFIKACIJE ZA SP: MAĐARSKA - SLOVENIJA, košarka</title>
+<desc>KVALIFIKACIJE ZA SP: MAĐARSKA - SLOVENIJA, košarka</desc>
+</programme>
+<programme start="20261207060000 +0000" stop="20261207080000 +0000" channel="Arena Sport 3 Croatia">
+<title>TALIJANSKA LIGA: JUVENTUS - UDINESE, nogomet</title>
+<desc>TALIJANSKA LIGA: JUVENTUS - UDINESE, nogomet</desc>
+</programme>
+<programme start="20261207080000 +0000" stop="20261207083000 +0000" channel="Arena Sport 3 Croatia">
+<title>Van kadra</title>
+<desc>Van kadra</desc>
+</programme>
+<programme start="20261207083000 +0000" stop="20261207090000 +0000" channel="Arena Sport 3 Croatia">
+<title>RED BULL: BEHIND THE BULLET, dokumentarni film, serija</title>
+<desc>RED BULL: BEHIND THE BULLET, dokumentarni film, serija</desc>
+</programme>
+<programme start="20261207090000 +0000" stop="20261207110000 +0000" channel="Arena Sport 3 Croatia">
+<title>PREMIER LEAGUE: BOURNEMOUTH - HULL, nogomet</title>
+<desc>PREMIER LEAGUE: BOURNEMOUTH - HULL, nogomet</desc>
+</programme>
+<programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="Arena Sport 3 Croatia">
+<title>MLB: WORLD SERIES G1, baseball</title>
+<desc>MLB: WORLD SERIES G1, baseball</desc>
+</programme>
+<programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="Arena Sport 3 Croatia">
+<title>ABA LIGA: CEDEVITA - CRVENA ZVEZDA, košarka</title>
+<desc>ABA LIGA: CEDEVITA - CRVENA ZVEZDA, košarka</desc>
+</programme>
+<programme start="20261207150000 +0000" stop="20261207163000 +0000" channel="Arena Sport 3 Croatia">
+<title>Red Bull: Bits of Baco</title>
+<desc>Red Bull: Bits of Baco</desc>
+</programme>
+<programme start="20261207163000 +0000" stop="20261207183000 +0000" channel="Arena Sport 3 Croatia">
+<title>UŽIVO: EUROPSKO PRVENSTVO Ž: SLOVENIJA - CRNA GORA, rukomet</title>
+<desc>UŽIVO: EUROPSKO PRVENSTVO Ž: SLOVENIJA - CRNA GORA, rukomet</desc>
+</programme>
+<programme start="20261207183000 +0000" stop="20261207190000 +0000" channel="Arena Sport 3 Croatia">
+<title>Red Bull Moto Spy, Snažan karakter čini vrhunskog vozača</title>
+<desc>Red Bull Moto Spy, Snažan karakter čini vrhunskog vozača</desc>
+</programme>
+<programme start="20261207190000 +0000" stop="20261207210000 +0000" channel="Arena Sport 3 Croatia">
+<title>UŽIVO: EUROPSKO PRVENSTVO Ž: ISLAND - MAĐARSKA, rukomet</title>
+<desc>UŽIVO: EUROPSKO PRVENSTVO Ž: ISLAND - MAĐARSKA, rukomet</desc>
+</programme>
+<programme start="20261207210000 +0000" stop="20261207220000 +0000" channel="Arena Sport 3 Croatia">
+<title>Slijedi vjetar, film</title>
+<desc>Slijedi vjetar, film</desc>
+</programme>
+<programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="Arena Sport 3 Croatia">
+<title>NEUSPJEH PRVAKA, emisija, serija</title>
+<desc>NEUSPJEH PRVAKA, emisija, serija</desc>
+</programme>
+<programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="Arena Sport 3 Croatia">
+<title>FRANCUSKA LIGA: MARSEILLE - NICE, nogomet</title>
+<desc>FRANCUSKA LIGA: MARSEILLE - NICE, nogomet</desc>
+</programme>
+<programme start="20261208010000 +0000" stop="20261208020000 +0000" channel="Arena Sport 3 Croatia">
+<title>TALIJANSKA LIGA: PREGLED KOLA, studio</title>
+<desc>TALIJANSKA LIGA: PREGLED KOLA, studio</desc>
+</programme>
+<programme start="20261208020000 +0000" stop="20261208040000 +0000" channel="Arena Sport 3 Croatia">
+<title>EUROPSKO PRVENSTVO Ž: FINALE, odbojka</title>
+<desc>EUROPSKO PRVENSTVO Ž: FINALE, odbojka</desc>
+</programme>
+<programme start="20261208040000 +0000" stop="20261208060000 +0000" channel="Arena Sport 3 Croatia">
+<title>KVALIFIKACIJE ZA SP: CRNA GORA - ŠPANJOLSKA, košarka</title>
+<desc>KVALIFIKACIJE ZA SP: CRNA GORA - ŠPANJOLSKA, košarka</desc>
+</programme>
+<programme start="20261208060000 +0000" stop="20261208080000 +0000" channel="Arena Sport 3 Croatia">
+<title>TALIJANSKA LIGA: FROSINONE - INTER, nogomet</title>
+<desc>TALIJANSKA LIGA: FROSINONE - INTER, nogomet</desc>
+</programme>
+<programme start="20261208080000 +0000" stop="20261208083000 +0000" channel="Arena Sport 3 Croatia">
+<title>Zviždaljka</title>
+<desc>Zviždaljka</desc>
+</programme>
+<programme start="20261208083000 +0000" stop="20261208090000 +0000" channel="Arena Sport 3 Croatia">
+<title>RED BULL: BEHIND THE BULLET, dokumentarni film, serija</title>
+<desc>RED BULL: BEHIND THE BULLET, dokumentarni film, serija</desc>
+</programme>
+<programme start="20261208090000 +0000" stop="20261208110000 +0000" channel="Arena Sport 3 Croatia">
+<title>PREMIER LEAGUE: MANCHESTER UNITED - COVENTRY, nogomet</title>
+<desc>PREMIER LEAGUE: MANCHESTER UNITED - COVENTRY, nogomet</desc>
+</programme>
+<programme start="20261208110000 +0000" stop="20261208130000 +0000" channel="Arena Sport 3 Croatia">
+<title>MLB: TAMPA BAY - BOSTON, baseball</title>
+<desc>MLB: TAMPA BAY - BOSTON, baseball</desc>
+</programme>
+<programme start="20261208130000 +0000" stop="20261208150000 +0000" channel="Arena Sport 3 Croatia">
+<title>ABA LIGA: IGOKEA - CIBONA, košarka</title>
+<desc>ABA LIGA: IGOKEA - CIBONA, košarka</desc>
+</programme>
+<programme start="20261208150000 +0000" stop="20261208170000 +0000" channel="Arena Sport 3 Croatia">
+<title>POLJSKA LIGA: MOTOR - WISLA, nogomet</title>
+<desc>POLJSKA LIGA: MOTOR - WISLA, nogomet</desc>
+</programme>
+<programme start="20261208170000 +0000" stop="20261208174500 +0000" channel="Arena Sport 3 Croatia">
+<title>Van kadra</title>
+<desc>Van kadra</desc>
+</programme>
+<programme start="20261208174500 +0000" stop="20261208200000 +0000" channel="Arena Sport 3 Croatia">
+<title>UŽIVO: LIGA PRVAKA: VIKING - FEYENOORD, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: VIKING - FEYENOORD, nogomet</desc>
+</programme>
+<programme start="20261208200000 +0000" stop="20261208220000 +0000" channel="Arena Sport 3 Croatia">
+<title>UŽIVO: LIGA PRVAKA: MANCHESTER UNITED - LEIPZIG, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: MANCHESTER UNITED - LEIPZIG, nogomet</desc>
+</programme>
+<programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Arena Sport 3 Croatia">
+<title>NEUSPJEH PRVAKA, emisija, serija</title>
+<desc>NEUSPJEH PRVAKA, emisija, serija</desc>
+</programme>
+<programme start="20261208230000 +0000" stop="20261209010000 +0000" channel="Arena Sport 3 Croatia">
+<title>FRANCUSKA LIGA: TOULOUSE - PSG, nogomet</title>
+<desc>FRANCUSKA LIGA: TOULOUSE - PSG, nogomet</desc>
+</programme>
+<programme start="20261209010000 +0000" stop="20261209020000 +0000" channel="Arena Sport 3 Croatia">
+<title>FRANCUSKA LIGA: PREGLED KOLA</title>
+<desc>FRANCUSKA LIGA: PREGLED KOLA</desc>
+</programme>
+<programme start="20261209020000 +0000" stop="20261209040000 +0000" channel="Arena Sport 3 Croatia">
+<title>EUROPSKO PRVENSTVO M: 1/2 FINALE, odbojka</title>
+<desc>EUROPSKO PRVENSTVO M: 1/2 FINALE, odbojka</desc>
+</programme>
+<programme start="20261209040000 +0000" stop="20261209060000 +0000" channel="Arena Sport 3 Croatia">
+<title>KVALIFIKACIJE ZA SP: UKRAJINA - CRNA GORA, košarka</title>
+<desc>KVALIFIKACIJE ZA SP: UKRAJINA - CRNA GORA, košarka</desc>
+</programme>
+<programme start="20261209060000 +0000" stop="20261209080000 +0000" channel="Arena Sport 3 Croatia">
+<title>TALIJANSKA LIGA: LAZIO - ATALANTA, nogomet</title>
+<desc>TALIJANSKA LIGA: LAZIO - ATALANTA, nogomet</desc>
+</programme>
+<programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="Arena Sport 4 Croatia">
+<title>ABA LIGA: ILIRIJA - PARTIZAN, košarka</title>
+<desc>ABA LIGA: ILIRIJA - PARTIZAN, košarka</desc>
+</programme>
+<programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="Arena Sport 4 Croatia">
+<title>COPPA ITALIA: JUVENTUS - SASSUOLO, nogomet</title>
+<desc>COPPA ITALIA: JUVENTUS - SASSUOLO, nogomet</desc>
+</programme>
+<programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="Arena Sport 4 Croatia">
+<title>RUMUNJSKA LIGA: BOTOSANI - U. CLUJ, nogomet</title>
+<desc>RUMUNJSKA LIGA: BOTOSANI - U. CLUJ, nogomet</desc>
+</programme>
+<programme start="20261207050000 +0000" stop="20261207070000 +0000" channel="Arena Sport 4 Croatia">
+<title>POLJSKA LIGA: CRACOVIA - WIDZEW, nogomet</title>
+<desc>POLJSKA LIGA: CRACOVIA - WIDZEW, nogomet</desc>
+</programme>
+<programme start="20261207070000 +0000" stop="20261207080000 +0000" channel="Arena Sport 4 Croatia">
+<title>MNR: ČEŠ/SLO, dokumentarni film, serija</title>
+<desc>MNR: ČEŠ/SLO, dokumentarni film, serija</desc>
+</programme>
+<programme start="20261207080000 +0000" stop="20261207100000 +0000" channel="Arena Sport 4 Croatia">
+<title>EUROPSKO PRVENSTVO Ž: 1/2 FINALA, odbojka</title>
+<desc>EUROPSKO PRVENSTVO Ž: 1/2 FINALA, odbojka</desc>
+</programme>
+<programme start="20261207100000 +0000" stop="20261207120000 +0000" channel="Arena Sport 4 Croatia">
+<title>LIGA PRVAKA: MANCHESTER CITY - NAPOLI, nogomet</title>
+<desc>LIGA PRVAKA: MANCHESTER CITY - NAPOLI, nogomet</desc>
+</programme>
+<programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="Arena Sport 4 Croatia">
+<title>FRANCUSKA LIGA: MONACO - ANGERS, nogomet</title>
+<desc>FRANCUSKA LIGA: MONACO - ANGERS, nogomet</desc>
+</programme>
+<programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="Arena Sport 4 Croatia">
+<title>CHAMPIONSHIP: BURNLEY - PRESTON, nogomet</title>
+<desc>CHAMPIONSHIP: BURNLEY - PRESTON, nogomet</desc>
+</programme>
+<programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="Arena Sport 4 Croatia">
+<title>KVALIFIKACIJE ZA SP: HRVATSKA - NIZOZEMSKA, košarka</title>
+<desc>KVALIFIKACIJE ZA SP: HRVATSKA - NIZOZEMSKA, košarka</desc>
+</programme>
+<programme start="20261207180000 +0000" stop="20261207210000 +0000" channel="Arena Sport 4 Croatia">
+<title>UŽIVO: NHL: NY ISLANDERS - COLORADO, hokej na ledu</title>
+<desc>UŽIVO: NHL: NY ISLANDERS - COLORADO, hokej na ledu</desc>
+</programme>
+<programme start="20261207210000 +0000" stop="20261207220000 +0000" channel="Arena Sport 4 Croatia">
+<title>LIGA PRVAKA: JADRAN HN - OLYMPIACOS, vaterpolo</title>
+<desc>LIGA PRVAKA: JADRAN HN - OLYMPIACOS, vaterpolo</desc>
+</programme>
+<programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="Arena Sport 4 Croatia">
+<title>Posljednji uspon: Povratak Willa Gadda na Kilimanjaro</title>
+<desc>Posljednji uspon: Povratak Willa Gadda na Kilimanjaro</desc>
+</programme>
+<programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="Arena Sport 4 Croatia">
+<title>ABA LIGA: CEDEVITA - CRVENA ZVEZDA, košarka</title>
+<desc>ABA LIGA: CEDEVITA - CRVENA ZVEZDA, košarka</desc>
+</programme>
+<programme start="20261208010000 +0000" stop="20261208030000 +0000" channel="Arena Sport 4 Croatia">
+<title>COPPA ITALIA: INTER - GENOA, nogomet</title>
+<desc>COPPA ITALIA: INTER - GENOA, nogomet</desc>
+</programme>
+<programme start="20261208030000 +0000" stop="20261208050000 +0000" channel="Arena Sport 4 Croatia">
+<title>RUMUNJSKA LIGA: FARUL - FCSB, nogomet</title>
+<desc>RUMUNJSKA LIGA: FARUL - FCSB, nogomet</desc>
+</programme>
+<programme start="20261208050000 +0000" stop="20261208070000 +0000" channel="Arena Sport 4 Croatia">
+<title>POLJSKA LIGA: ZAGLEBIE - WISLA KRAKOW, nogomet</title>
+<desc>POLJSKA LIGA: ZAGLEBIE - WISLA KRAKOW, nogomet</desc>
+</programme>
+<programme start="20261208070000 +0000" stop="20261208080000 +0000" channel="Arena Sport 4 Croatia">
+<title>MNR: ENG/ŠKO, dokumentarni film, serija</title>
+<desc>MNR: ENG/ŠKO, dokumentarni film, serija</desc>
+</programme>
+<programme start="20261208080000 +0000" stop="20261208100000 +0000" channel="Arena Sport 4 Croatia">
+<title>EUROPSKO PRVENSTVO Ž: 1/2 FINALA, odbojka</title>
+<desc>EUROPSKO PRVENSTVO Ž: 1/2 FINALA, odbojka</desc>
+</programme>
+<programme start="20261208100000 +0000" stop="20261208120000 +0000" channel="Arena Sport 4 Croatia">
+<title>LIGA PRVAKA: PSG - ROMA, nogomet</title>
+<desc>LIGA PRVAKA: PSG - ROMA, nogomet</desc>
+</programme>
+<programme start="20261208120000 +0000" stop="20261208140000 +0000" channel="Arena Sport 4 Croatia">
+<title>FRANCUSKA LIGA: LILLE - AUXERRE, nogomet</title>
+<desc>FRANCUSKA LIGA: LILLE - AUXERRE, nogomet</desc>
+</programme>
+<programme start="20261208140000 +0000" stop="20261208160000 +0000" channel="Arena Sport 4 Croatia">
+<title>CHAMPIONSHIP: BOLTON - BLACKBURN, nogomet</title>
+<desc>CHAMPIONSHIP: BOLTON - BLACKBURN, nogomet</desc>
+</programme>
+<programme start="20261208160000 +0000" stop="20261208174500 +0000" channel="Arena Sport 4 Croatia">
+<title>KVALIFIKACIJE ZA SP: BIH - LITVA, košarka</title>
+<desc>KVALIFIKACIJE ZA SP: BIH - LITVA, košarka</desc>
+</programme>
+<programme start="20261208174500 +0000" stop="20261208200000 +0000" channel="Arena Sport 4 Croatia">
+<title>UŽIVO: LIGA PRVAKA: VILLAREAL - SABAH, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: VILLAREAL - SABAH, nogomet</desc>
+</programme>
+<programme start="20261208200000 +0000" stop="20261208220000 +0000" channel="Arena Sport 4 Croatia">
+<title>UŽIVO: LIGA PRVAKA: MULTIPRIJENOS, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: MULTIPRIJENOS, nogomet</desc>
+</programme>
+<programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Arena Sport 4 Croatia">
+<title>LIGA PRVAKA: BARCELONETA - JADRAN ST, vaterpolo</title>
+<desc>LIGA PRVAKA: BARCELONETA - JADRAN ST, vaterpolo</desc>
+</programme>
+<programme start="20261208230000 +0000" stop="20261209010000 +0000" channel="Arena Sport 4 Croatia">
+<title>ABA LIGA: Zadar - Mega, košarka</title>
+<desc>ABA LIGA: Zadar - Mega, košarka</desc>
+</programme>
+<programme start="20261209010000 +0000" stop="20261209030000 +0000" channel="Arena Sport 4 Croatia">
+<title>COPPA ITALIA: COMO - CREMONESE, nogomet</title>
+<desc>COPPA ITALIA: COMO - CREMONESE, nogomet</desc>
+</programme>
+<programme start="20261209030000 +0000" stop="20261209050000 +0000" channel="Arena Sport 4 Croatia">
+<title>RUMUNJSKA LIGA: FARUL - FCSB, nogomet</title>
+<desc>RUMUNJSKA LIGA: FARUL - FCSB, nogomet</desc>
+</programme>
+<programme start="20261209050000 +0000" stop="20261209070000 +0000" channel="Arena Sport 4 Croatia">
+<title>POLJSKA LIGA: WIECZYSTA - KORONA, nogomet</title>
+<desc>POLJSKA LIGA: WIECZYSTA - KORONA, nogomet</desc>
+</programme>
+<programme start="20261209070000 +0000" stop="20261209080000 +0000" channel="Arena Sport 4 Croatia">
+<title>MNR: ČEŠ/SLO, dokumentarni film, serija</title>
+<desc>MNR: ČEŠ/SLO, dokumentarni film, serija</desc>
+</programme>
+<programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207050000 +0000" stop="20261207070000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207070000 +0000" stop="20261207090000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207090000 +0000" stop="20261207110000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="Arena Sport 5 Croatia">
+<title>NHL: PITTSBURGH - SAN JOSE, hokej na ledu</title>
+<desc>NHL: PITTSBURGH - SAN JOSE, hokej na ledu</desc>
+</programme>
+<programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="Arena Sport 5 Croatia">
+<title>DIJAMANTNA LIGA: DOHA, atletika</title>
+<desc>DIJAMANTNA LIGA: DOHA, atletika</desc>
+</programme>
+<programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="Arena Sport 5 Croatia">
+<title>UŽIVO: POLJSKA LIGA: WISLA P - SLASK, nogomet</title>
+<desc>UŽIVO: POLJSKA LIGA: WISLA P - SLASK, nogomet</desc>
+</programme>
+<programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="Arena Sport 5 Croatia">
+<title>CHAMPIONSHIP: SHEFFIELD UTD. - WEST HAM, nogomet</title>
+<desc>CHAMPIONSHIP: SHEFFIELD UTD. - WEST HAM, nogomet</desc>
+</programme>
+<programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="Arena Sport 5 Croatia">
+<title>RUMUNJSKA LIGA: BOTOSANI - U. CLUJ, nogomet</title>
+<desc>RUMUNJSKA LIGA: BOTOSANI - U. CLUJ, nogomet</desc>
+</programme>
+<programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208010000 +0000" stop="20261208030000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208030000 +0000" stop="20261208050000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208050000 +0000" stop="20261208070000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208070000 +0000" stop="20261208090000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208090000 +0000" stop="20261208110000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208110000 +0000" stop="20261208130000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208130000 +0000" stop="20261208150000 +0000" channel="Arena Sport 5 Croatia">
+<title>NHL: ST. LOUIS - NASHVILLE, hokej na ledu</title>
+<desc>NHL: ST. LOUIS - NASHVILLE, hokej na ledu</desc>
+</programme>
+<programme start="20261208150000 +0000" stop="20261208170000 +0000" channel="Arena Sport 5 Croatia">
+<title>DIJAMANTNA LIGA: OSLO, atletika</title>
+<desc>DIJAMANTNA LIGA: OSLO, atletika</desc>
+</programme>
+<programme start="20261208170000 +0000" stop="20261208190000 +0000" channel="Arena Sport 5 Croatia">
+<title>UŽIVO: ABA2 LIGA: SLOBODA UŽICE - SUTJESKA, košarka</title>
+<desc>UŽIVO: ABA2 LIGA: SLOBODA UŽICE - SUTJESKA, košarka</desc>
+</programme>
+<programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="Arena Sport 5 Croatia">
+<title>MNR: BRAZIL - ARGENTINA, nogomet, serija</title>
+<desc>MNR: BRAZIL - ARGENTINA, nogomet, serija</desc>
+</programme>
+<programme start="20261208200000 +0000" stop="20261208220000 +0000" channel="Arena Sport 5 Croatia">
+<title>UŽIVO: LIGA PRVAKA: ASTON VILLA - PSG, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: ASTON VILLA - PSG, nogomet</desc>
+</programme>
+<programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Arena Sport 5 Croatia">
+<title>RUMUNJSKA LIGA: FARUL - FCSB, nogomet</title>
+<desc>RUMUNJSKA LIGA: FARUL - FCSB, nogomet</desc>
+</programme>
+<programme start="20261208230000 +0000" stop="20261209010000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209010000 +0000" stop="20261209030000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209030000 +0000" stop="20261209050000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209050000 +0000" stop="20261209070000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209070000 +0000" stop="20261209090000 +0000" channel="Arena Sport 5 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207050000 +0000" stop="20261207070000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207070000 +0000" stop="20261207090000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207090000 +0000" stop="20261207110000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="Arena Sport 6 Croatia">
+<title>FRANCUSKA LIGA: RENNES - BREST, nogomet</title>
+<desc>FRANCUSKA LIGA: RENNES - BREST, nogomet</desc>
+</programme>
+<programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="Arena Sport 6 Croatia">
+<title>PREMIER LEAGUE: ASTON VILLA - CRYSTAL PALACE, nogomet</title>
+<desc>PREMIER LEAGUE: ASTON VILLA - CRYSTAL PALACE, nogomet</desc>
+</programme>
+<programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="Arena Sport 6 Croatia">
+<title>UŽIVO: RUMUNJSKA LIGA: DINAMO B. - OTELUL, nogomet</title>
+<desc>UŽIVO: RUMUNJSKA LIGA: DINAMO B. - OTELUL, nogomet</desc>
+</programme>
+<programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="Arena Sport 6 Croatia">
+<title>SVJETSKO PRVENSTVO Ž: FINALE, košarka</title>
+<desc>SVJETSKO PRVENSTVO Ž: FINALE, košarka</desc>
+</programme>
+<programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="Arena Sport 6 Croatia">
+<title>POLJSKA LIGA: WISLA PLOCK - SLASK, nogomet</title>
+<desc>POLJSKA LIGA: WISLA PLOCK - SLASK, nogomet</desc>
+</programme>
+<programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208010000 +0000" stop="20261208030000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208030000 +0000" stop="20261208050000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208050000 +0000" stop="20261208070000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208070000 +0000" stop="20261208090000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208090000 +0000" stop="20261208110000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208110000 +0000" stop="20261208130000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208130000 +0000" stop="20261208140000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208140000 +0000" stop="20261208160000 +0000" channel="Arena Sport 6 Croatia">
+<title>FRANCUSKA LIGA: MONACO - ANGERS, nogomet</title>
+<desc>FRANCUSKA LIGA: MONACO - ANGERS, nogomet</desc>
+</programme>
+<programme start="20261208160000 +0000" stop="20261208180000 +0000" channel="Arena Sport 6 Croatia">
+<title>PREMIER LEAGUE: LEEDS - IPSWICH, nogomet</title>
+<desc>PREMIER LEAGUE: LEEDS - IPSWICH, nogomet</desc>
+</programme>
+<programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="Arena Sport 6 Croatia">
+<title>TALIJANSKA LIGA: VENEZIA - SASSUOLO, nogomet</title>
+<desc>TALIJANSKA LIGA: VENEZIA - SASSUOLO, nogomet</desc>
+</programme>
+<programme start="20261208200000 +0000" stop="20261208220000 +0000" channel="Arena Sport 6 Croatia">
+<title>UŽIVO: LIGA PRVAKA: NAPOLI - CLUB BRUGGE, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: NAPOLI - CLUB BRUGGE, nogomet</desc>
+</programme>
+<programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Arena Sport 6 Croatia">
+<title>POLJSKA LIGA: PIAST - JAGIELLONIA, nogomet</title>
+<desc>POLJSKA LIGA: PIAST - JAGIELLONIA, nogomet</desc>
+</programme>
+<programme start="20261208230000 +0000" stop="20261209010000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209010000 +0000" stop="20261209030000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209030000 +0000" stop="20261209050000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209050000 +0000" stop="20261209070000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209070000 +0000" stop="20261209090000 +0000" channel="Arena Sport 6 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: OLYMPIACOS - MILAN, nogomet</title>
+<desc>EUROPA LIGA: OLYMPIACOS - MILAN, nogomet</desc>
+</programme>
+<programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: LILLE - BAYERN, nogomet</title>
+<desc>LIGA PRVAKA: LILLE - BAYERN, nogomet</desc>
+</programme>
+<programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="Arena Sport 7 Croatia">
+<title>KONFERENCIJSKA LIGA: KAIRAT - MJALLBY, nogomet</title>
+<desc>KONFERENCIJSKA LIGA: KAIRAT - MJALLBY, nogomet</desc>
+</programme>
+<programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: SAŽETAK, nogomet</title>
+<desc>LIGA PRVAKA: SAŽETAK, nogomet</desc>
+</programme>
+<programme start="20261207070000 +0000" stop="20261207090000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: DINAMO - BAYER LEVERKUSEN, nogomet</title>
+<desc>EUROPA LIGA: DINAMO - BAYER LEVERKUSEN, nogomet</desc>
+</programme>
+<programme start="20261207090000 +0000" stop="20261207093000 +0000" channel="Arena Sport 7 Croatia">
+<title>MAGAZIN LIGE PRVAKA, emisija</title>
+<desc>MAGAZIN LIGE PRVAKA, emisija</desc>
+</programme>
+<programme start="20261207093000 +0000" stop="20261207100000 +0000" channel="Arena Sport 7 Croatia">
+<title>GREATEST CLUB, emisija</title>
+<desc>GREATEST CLUB, emisija</desc>
+</programme>
+<programme start="20261207100000 +0000" stop="20261207110000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: SAŽETAK, nogomet</title>
+<desc>EUROPA LIGA: SAŽETAK, nogomet</desc>
+</programme>
+<programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: PLZEN - BENFICA, nogomet</title>
+<desc>EUROPA LIGA: PLZEN - BENFICA, nogomet</desc>
+</programme>
+<programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: SAŽETAK, nogomet</title>
+<desc>LIGA PRVAKA: SAŽETAK, nogomet</desc>
+</programme>
+<programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="Arena Sport 7 Croatia">
+<title>KONFERENCIJSKA LIGA: HAJDUK - ST. TRUIDEN, nogomet</title>
+<desc>KONFERENCIJSKA LIGA: HAJDUK - ST. TRUIDEN, nogomet</desc>
+</programme>
+<programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: COMO - AEK, nogomet</title>
+<desc>LIGA PRVAKA: COMO - AEK, nogomet</desc>
+</programme>
+<programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: JUVENTUS - OMONIA, nogomet</title>
+<desc>EUROPA LIGA: JUVENTUS - OMONIA, nogomet</desc>
+</programme>
+<programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="Arena Sport 7 Croatia">
+<title>KONFERENCIJSKA LIGA: BORAC - ATALANTA, nogomet</title>
+<desc>KONFERENCIJSKA LIGA: BORAC - ATALANTA, nogomet</desc>
+</programme>
+<programme start="20261207220000 +0000" stop="20261208000000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: REAL MADRID - PSV, nogomet</title>
+<desc>LIGA PRVAKA: REAL MADRID - PSV, nogomet</desc>
+</programme>
+<programme start="20261208000000 +0000" stop="20261208020000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: PLZEN - BENFICA, nogomet</title>
+<desc>EUROPA LIGA: PLZEN - BENFICA, nogomet</desc>
+</programme>
+<programme start="20261208020000 +0000" stop="20261208040000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: INTER - STUTTGART, nogomet</title>
+<desc>LIGA PRVAKA: INTER - STUTTGART, nogomet</desc>
+</programme>
+<programme start="20261208040000 +0000" stop="20261208060000 +0000" channel="Arena Sport 7 Croatia">
+<title>KONFERENCIJSKA LIGA: BRIGHTON - U. CRAIOVA, nogomet</title>
+<desc>KONFERENCIJSKA LIGA: BRIGHTON - U. CRAIOVA, nogomet</desc>
+</programme>
+<programme start="20261208060000 +0000" stop="20261208070000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: SAŽETAK, nogomet</title>
+<desc>LIGA PRVAKA: SAŽETAK, nogomet</desc>
+</programme>
+<programme start="20261208070000 +0000" stop="20261208090000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: JUVENTUS - OMONIA, nogomet</title>
+<desc>EUROPA LIGA: JUVENTUS - OMONIA, nogomet</desc>
+</programme>
+<programme start="20261208090000 +0000" stop="20261208093000 +0000" channel="Arena Sport 7 Croatia">
+<title>MAGAZIN LIGE PRVAKA, emisija</title>
+<desc>MAGAZIN LIGE PRVAKA, emisija</desc>
+</programme>
+<programme start="20261208093000 +0000" stop="20261208100000 +0000" channel="Arena Sport 7 Croatia">
+<title>GREATEST CLUB, emisija</title>
+<desc>GREATEST CLUB, emisija</desc>
+</programme>
+<programme start="20261208100000 +0000" stop="20261208110000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: SAŽETAK, nogomet</title>
+<desc>EUROPA LIGA: SAŽETAK, nogomet</desc>
+</programme>
+<programme start="20261208110000 +0000" stop="20261208130000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: CELTA - BOURNEMOUTH, nogomet</title>
+<desc>EUROPA LIGA: CELTA - BOURNEMOUTH, nogomet</desc>
+</programme>
+<programme start="20261208130000 +0000" stop="20261208140000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: SAŽETAK, nogomet</title>
+<desc>LIGA PRVAKA: SAŽETAK, nogomet</desc>
+</programme>
+<programme start="20261208140000 +0000" stop="20261208160000 +0000" channel="Arena Sport 7 Croatia">
+<title>KONFERENCIJSKA LIGA: GENT - CRVENA ZVEZDA, nogomet</title>
+<desc>KONFERENCIJSKA LIGA: GENT - CRVENA ZVEZDA, nogomet</desc>
+</programme>
+<programme start="20261208160000 +0000" stop="20261208180000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: CLUB BRUGGE - LIVERPOOL, nogomet</title>
+<desc>LIGA PRVAKA: CLUB BRUGGE - LIVERPOOL, nogomet</desc>
+</programme>
+<programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: TORREENSE - CELTIC, nogomet</title>
+<desc>EUROPA LIGA: TORREENSE - CELTIC, nogomet</desc>
+</programme>
+<programme start="20261208200000 +0000" stop="20261208220000 +0000" channel="Arena Sport 7 Croatia">
+<title>UŽIVO: LIGA PRVAKA: BAYERN - SLAVIA PRAG, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: BAYERN - SLAVIA PRAG, nogomet</desc>
+</programme>
+<programme start="20261208220000 +0000" stop="20261209000000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: VIKING - FEYENOORD, nogomet</title>
+<desc>LIGA PRVAKA: VIKING - FEYENOORD, nogomet</desc>
+</programme>
+<programme start="20261209000000 +0000" stop="20261209020000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: CELTA - BOURNEMOUTH, nogomet</title>
+<desc>EUROPA LIGA: CELTA - BOURNEMOUTH, nogomet</desc>
+</programme>
+<programme start="20261209020000 +0000" stop="20261209040000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: MANCHESTER UNITED - LEIPZIG, nogomet</title>
+<desc>LIGA PRVAKA: MANCHESTER UNITED - LEIPZIG, nogomet</desc>
+</programme>
+<programme start="20261209040000 +0000" stop="20261209060000 +0000" channel="Arena Sport 7 Croatia">
+<title>KONFERENCIJSKA LIGA: HEARTS - MONACO, nogomet</title>
+<desc>KONFERENCIJSKA LIGA: HEARTS - MONACO, nogomet</desc>
+</programme>
+<programme start="20261209060000 +0000" stop="20261209070000 +0000" channel="Arena Sport 7 Croatia">
+<title>LIGA PRVAKA: SAŽETAK, nogomet</title>
+<desc>LIGA PRVAKA: SAŽETAK, nogomet</desc>
+</programme>
+<programme start="20261209070000 +0000" stop="20261209090000 +0000" channel="Arena Sport 7 Croatia">
+<title>EUROPA LIGA: TORREENSE - CELTIC, nogomet</title>
+<desc>EUROPA LIGA: TORREENSE - CELTIC, nogomet</desc>
+</programme>
+<programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="Arena Sport 8 Croatia">
+<title>IBO SUPER FLYWEIGHT WORLD CHAMPIONSHIP: MALAJIKA - MAMA, boks</title>
+<desc>IBO SUPER FLYWEIGHT WORLD CHAMPIONSHIP: MALAJIKA - MAMA, boks</desc>
+</programme>
+<programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="Arena Sport 8 Croatia">
+<title>MLB: NY YANKEES - NY METS, baseball</title>
+<desc>MLB: NY YANKEES - NY METS, baseball</desc>
+</programme>
+<programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="Arena Sport 8 Croatia">
+<title>DIJAMANTNA LIGA: BRUSSELS DAN 1, atletika</title>
+<desc>DIJAMANTNA LIGA: BRUSSELS DAN 1, atletika</desc>
+</programme>
+<programme start="20261207050000 +0000" stop="20261207080000 +0000" channel="Arena Sport 8 Croatia">
+<title>NFL: LA RAMS - KANSAS CITY, američki nogomet</title>
+<desc>NFL: LA RAMS - KANSAS CITY, američki nogomet</desc>
+</programme>
+<programme start="20261207080000 +0000" stop="20261207100000 +0000" channel="Arena Sport 8 Croatia">
+<title>COPA SUDAMERICANA: BOCA JUNIORS - SAO PAULO, nogomet</title>
+<desc>COPA SUDAMERICANA: BOCA JUNIORS - SAO PAULO, nogomet</desc>
+</programme>
+<programme start="20261207100000 +0000" stop="20261207103000 +0000" channel="Arena Sport 8 Croatia">
+<title>ARENA SPECIJAL, emisija, serija</title>
+<desc>ARENA SPECIJAL, emisija, serija</desc>
+</programme>
+<programme start="20261207103000 +0000" stop="20261207110000 +0000" channel="Arena Sport 8 Croatia">
+<title>Sport bez granica</title>
+<desc>Sport bez granica</desc>
+</programme>
+<programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="Arena Sport 8 Croatia">
+<title>NHL: PITTSBURGH - SAN JOSE, hokej na ledu</title>
+<desc>NHL: PITTSBURGH - SAN JOSE, hokej na ledu</desc>
+</programme>
+<programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="Arena Sport 8 Croatia">
+<title>MLB: NY YANKEES - NY METS, baseball</title>
+<desc>MLB: NY YANKEES - NY METS, baseball</desc>
+</programme>
+<programme start="20261207150000 +0000" stop="20261207180000 +0000" channel="Arena Sport 8 Croatia">
+<title>NFL: LA RAMS - KANSAS CITY, američki nogomet</title>
+<desc>NFL: LA RAMS - KANSAS CITY, američki nogomet</desc>
+</programme>
+<programme start="20261207180000 +0000" stop="20261207200000 +0000" channel="Arena Sport 8 Croatia">
+<title>KVALIFIKACIJE ZA SP: SRBIJA - ITALIJA, košarka</title>
+<desc>KVALIFIKACIJE ZA SP: SRBIJA - ITALIJA, košarka</desc>
+</programme>
+<programme start="20261207200000 +0000" stop="20261207220000 +0000" channel="Arena Sport 8 Croatia">
+<title>COPA LIBERTADORES: FINALE, nogomet</title>
+<desc>COPA LIBERTADORES: FINALE, nogomet</desc>
+</programme>
+<programme start="20261207220000 +0000" stop="20261207230000 +0000" channel="Arena Sport 8 Croatia">
+<title>Neka nose ručnike</title>
+<desc>Neka nose ručnike</desc>
+</programme>
+<programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="Arena Sport 8 Croatia">
+<title>WBC SUPER MIDDLEWEIGHT WORLD CHAMPIONSHIP: MBILI - SULECKI, boks</title>
+<desc>WBC SUPER MIDDLEWEIGHT WORLD CHAMPIONSHIP: MBILI - SULECKI, boks</desc>
+</programme>
+<programme start="20261208010000 +0000" stop="20261208030000 +0000" channel="Arena Sport 8 Croatia">
+<title>MLB: LA DODGERS - ATLANTA, baseball</title>
+<desc>MLB: LA DODGERS - ATLANTA, baseball</desc>
+</programme>
+<programme start="20261208030000 +0000" stop="20261208050000 +0000" channel="Arena Sport 8 Croatia">
+<title>DIJAMANTNA LIGA: BRUSSELS DAN 2, atletika</title>
+<desc>DIJAMANTNA LIGA: BRUSSELS DAN 2, atletika</desc>
+</programme>
+<programme start="20261208050000 +0000" stop="20261208080000 +0000" channel="Arena Sport 8 Croatia">
+<title>NFL: REDZONE, američki nogomet</title>
+<desc>NFL: REDZONE, američki nogomet</desc>
+</programme>
+<programme start="20261208080000 +0000" stop="20261208100000 +0000" channel="Arena Sport 8 Croatia">
+<title>COPA SUDAMERICANA: FINALE, nogomet</title>
+<desc>COPA SUDAMERICANA: FINALE, nogomet</desc>
+</programme>
+<programme start="20261208100000 +0000" stop="20261208103000 +0000" channel="Arena Sport 8 Croatia">
+<title>ARENA SPECIJAL, emisija, serija</title>
+<desc>ARENA SPECIJAL, emisija, serija</desc>
+</programme>
+<programme start="20261208103000 +0000" stop="20261208110000 +0000" channel="Arena Sport 8 Croatia">
+<title>Sport bez granica</title>
+<desc>Sport bez granica</desc>
+</programme>
+<programme start="20261208110000 +0000" stop="20261208130000 +0000" channel="Arena Sport 8 Croatia">
+<title>NHL: ST. LOUIS - NASHVILLE, hokej na ledu</title>
+<desc>NHL: ST. LOUIS - NASHVILLE, hokej na ledu</desc>
+</programme>
+<programme start="20261208130000 +0000" stop="20261208150000 +0000" channel="Arena Sport 8 Croatia">
+<title>MLB: LA DODGERS - ATLANTA, baseball</title>
+<desc>MLB: LA DODGERS - ATLANTA, baseball</desc>
+</programme>
+<programme start="20261208150000 +0000" stop="20261208180000 +0000" channel="Arena Sport 8 Croatia">
+<title>NFL: PITTSBURGH - HOUSTON, američki nogomet</title>
+<desc>NFL: PITTSBURGH - HOUSTON, američki nogomet</desc>
+</programme>
+<programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="Arena Sport 8 Croatia">
+<title>KVALIFIKACIJE ZA SP: POLJSKA - HRVATSKA, košarka</title>
+<desc>KVALIFIKACIJE ZA SP: POLJSKA - HRVATSKA, košarka</desc>
+</programme>
+<programme start="20261208200000 +0000" stop="20261208220000 +0000" channel="Arena Sport 8 Croatia">
+<title>UŽIVO: LIGA PRVAKA: ROMA - SPORTING, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: ROMA - SPORTING, nogomet</desc>
+</programme>
+<programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Arena Sport 8 Croatia">
+<title>Tommy</title>
+<desc>Tommy</desc>
+</programme>
+<programme start="20261208230000 +0000" stop="20261209010000 +0000" channel="Arena Sport 8 Croatia">
+<title>IBO SUPER WELTERWEIGHT WORLD CHAMPIONSHIP: LIMA - KOOPMAN, boks</title>
+<desc>IBO SUPER WELTERWEIGHT WORLD CHAMPIONSHIP: LIMA - KOOPMAN, boks</desc>
+</programme>
+<programme start="20261209010000 +0000" stop="20261209030000 +0000" channel="Arena Sport 8 Croatia">
+<title>MLB: BOSTON - CHICAGO CUBS, baseball</title>
+<desc>MLB: BOSTON - CHICAGO CUBS, baseball</desc>
+</programme>
+<programme start="20261209030000 +0000" stop="20261209050000 +0000" channel="Arena Sport 8 Croatia">
+<title>DIJAMANTNA LIGA: RABAT, atletika</title>
+<desc>DIJAMANTNA LIGA: RABAT, atletika</desc>
+</programme>
+<programme start="20261209050000 +0000" stop="20261209080000 +0000" channel="Arena Sport 8 Croatia">
+<title>NFL: PITTSBURGH - HOUSTON, američki nogomet</title>
+<desc>NFL: PITTSBURGH - HOUSTON, američki nogomet</desc>
+</programme>
+<programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="Arena Sport 9 Croatia">
+<title>MALAJIKA - MAMA</title>
+<desc>Boks, IBO SUPER FLYWEIGHT WORLD CHAMPIONSHIP</desc>
+</programme>
+<programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="Arena Sport 9 Croatia">
+<title>NY YANKEES - NY METS</title>
+<desc>Baseball, MLB</desc>
+</programme>
+<programme start="20261207040000 +0000" stop="20261207060000 +0000" channel="Arena Sport 9 Croatia">
+<title>BRUSSELS DAN 1</title>
+<desc>Atletika, DIJAMANTNA LIGA</desc>
+</programme>
+<programme start="20261207060000 +0000" stop="20261207090000 +0000" channel="Arena Sport 9 Croatia">
+<title>LA RAMS - KANSAS CITY</title>
+<desc>Američki nogomet, NFL</desc>
+</programme>
+<programme start="20261207090000 +0000" stop="20261207110000 +0000" channel="Arena Sport 9 Croatia">
+<title>BOCA JUNIORS - SAO PAULO</title>
+<desc>Nogomet, COPA SUDAMERICANA</desc>
+</programme>
+<programme start="20261207110000 +0000" stop="20261207113000 +0000" channel="Arena Sport 9 Croatia">
+<title>ARENA SPECIJAL</title>
+<desc>Emisija, EMISIJA</desc>
+</programme>
+<programme start="20261207113000 +0000" stop="20261207120000 +0000" channel="Arena Sport 9 Croatia">
+<title>SPORT BEZ GRANICA</title>
+<desc>Emisija, EMISIJA</desc>
+</programme>
+<programme start="20261207120000 +0000" stop="20261207140000 +0000" channel="Arena Sport 9 Croatia">
+<title>PITTSBURGH - SAN JOSE</title>
+<desc>Hokej na ledu, NHL</desc>
+</programme>
+<programme start="20261207140000 +0000" stop="20261207160000 +0000" channel="Arena Sport 9 Croatia">
+<title>NY YANKEES - NY METS</title>
+<desc>Baseball, MLB</desc>
+</programme>
+<programme start="20261207160000 +0000" stop="20261207190000 +0000" channel="Arena Sport 9 Croatia">
+<title>LA RAMS - KANSAS CITY</title>
+<desc>Američki nogomet, NFL</desc>
+</programme>
+<programme start="20261207190000 +0000" stop="20261207210000 +0000" channel="Arena Sport 9 Croatia">
+<title>SRBIJA - ITALIJA</title>
+<desc>Košarka, KVALIFIKACIJE ZA SP</desc>
+</programme>
+<programme start="20261207210000 +0000" stop="20261207230000 +0000" channel="Arena Sport 9 Croatia">
+<title>FINALE</title>
+<desc>Nogomet, COPA LIBERTADORES</desc>
+</programme>
+<programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="Arena Sport 9 Croatia">
+<title>LET THEM WEAR TOWELS</title>
+<desc>Dokumentarni film, DOKUMENTARNI FILM</desc>
+</programme>
+<programme start="20261208000000 +0000" stop="20261208020000 +0000" channel="Arena Sport 9 Croatia">
+<title>MBILI - SULECKI</title>
+<desc>Boks, WBC SUPER MIDDLEWEIGHT WORLD CHAMPIONSHIP</desc>
+</programme>
+<programme start="20261208020000 +0000" stop="20261208040000 +0000" channel="Arena Sport 9 Croatia">
+<title>LA DODGERS - ATLANTA</title>
+<desc>Baseball, MLB</desc>
+</programme>
+<programme start="20261208040000 +0000" stop="20261208060000 +0000" channel="Arena Sport 9 Croatia">
+<title>BRUSSELS DAN 2</title>
+<desc>Atletika, DIJAMANTNA LIGA</desc>
+</programme>
+<programme start="20261208060000 +0000" stop="20261208090000 +0000" channel="Arena Sport 9 Croatia">
+<title>REDZONE</title>
+<desc>Američki nogomet, NFL</desc>
+</programme>
+<programme start="20261208090000 +0000" stop="20261208110000 +0000" channel="Arena Sport 9 Croatia">
+<title>FINALE</title>
+<desc>Nogomet, COPA SUDAMERICANA</desc>
+</programme>
+<programme start="20261208110000 +0000" stop="20261208113000 +0000" channel="Arena Sport 9 Croatia">
+<title>ARENA SPECIJAL</title>
+<desc>Emisija, EMISIJA</desc>
+</programme>
+<programme start="20261208113000 +0000" stop="20261208120000 +0000" channel="Arena Sport 9 Croatia">
+<title>SPORT BEZ GRANICA</title>
+<desc>Emisija, EMISIJA</desc>
+</programme>
+<programme start="20261208120000 +0000" stop="20261208140000 +0000" channel="Arena Sport 9 Croatia">
+<title>ST. LOUIS - NASHVILLE</title>
+<desc>Hokej na ledu, NHL</desc>
+</programme>
+<programme start="20261208140000 +0000" stop="20261208160000 +0000" channel="Arena Sport 9 Croatia">
+<title>LA DODGERS - ATLANTA</title>
+<desc>Baseball, MLB</desc>
+</programme>
+<programme start="20261208160000 +0000" stop="20261208190000 +0000" channel="Arena Sport 9 Croatia">
+<title>PITTSBURGH - HOUSTON</title>
+<desc>Američki nogomet, NFL</desc>
+</programme>
+<programme start="20261208190000 +0000" stop="20261208210000 +0000" channel="Arena Sport 9 Croatia">
+<title>POLJSKA - HRVATSKA</title>
+<desc>Košarka, KVALIFIKACIJE ZA SP</desc>
+</programme>
+<programme start="20261208210000 +0000" stop="20261208230000 +0000" channel="Arena Sport 9 Croatia">
+<title>ROMA - SPORTING</title>
+<desc>Nogomet, LIGA PRVAKA</desc>
+</programme>
+<programme start="20261208230000 +0000" stop="20261209000000 +0000" channel="Arena Sport 9 Croatia">
+<title>TOMMY</title>
+<desc>Dokumentarni film, DOKUMENTARNI FILM</desc>
+</programme>
+<programme start="20261209000000 +0000" stop="20261209020000 +0000" channel="Arena Sport 9 Croatia">
+<title>LIMA - KOOPMAN</title>
+<desc>Boks, IBO SUPER WELTERWEIGHT WORLD CHAMPIONSHIP</desc>
+</programme>
+<programme start="20261209020000 +0000" stop="20261209040000 +0000" channel="Arena Sport 9 Croatia">
+<title>BOSTON - CHICAGO CUBS</title>
+<desc>Baseball, MLB</desc>
+</programme>
+<programme start="20261209040000 +0000" stop="20261209060000 +0000" channel="Arena Sport 9 Croatia">
+<title>RABAT</title>
+<desc>Atletika, DIJAMANTNA LIGA</desc>
+</programme>
+<programme start="20261209060000 +0000" stop="20261209090000 +0000" channel="Arena Sport 9 Croatia">
+<title>PITTSBURGH - HOUSTON</title>
+<desc>Američki nogomet, NFL</desc>
+</programme>
+<programme start="20261206230000 +0000" stop="20261207010000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207010000 +0000" stop="20261207030000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207030000 +0000" stop="20261207050000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207050000 +0000" stop="20261207070000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207070000 +0000" stop="20261207090000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207090000 +0000" stop="20261207110000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207110000 +0000" stop="20261207130000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207130000 +0000" stop="20261207150000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207150000 +0000" stop="20261207170000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207170000 +0000" stop="20261207190000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207190000 +0000" stop="20261207210000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207210000 +0000" stop="20261207230000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261207230000 +0000" stop="20261208010000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208010000 +0000" stop="20261208030000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208030000 +0000" stop="20261208050000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208050000 +0000" stop="20261208070000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208070000 +0000" stop="20261208090000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208090000 +0000" stop="20261208110000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208110000 +0000" stop="20261208130000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208130000 +0000" stop="20261208150000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208150000 +0000" stop="20261208170000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208170000 +0000" stop="20261208190000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261208200000 +0000" stop="20261208230000 +0000" channel="Arena Sport 10 Croatia">
+<title>UŽIVO: LIGA PRVAKA: AEK - GALATASARAY, nogomet</title>
+<desc>UŽIVO: LIGA PRVAKA: AEK - GALATASARAY, nogomet</desc>
+</programme>
+<programme start="20261208230000 +0000" stop="20261209010000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209010000 +0000" stop="20261209030000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209030000 +0000" stop="20261209050000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209050000 +0000" stop="20261209070000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
+</programme>
+<programme start="20261209070000 +0000" stop="20261209090000 +0000" channel="Arena Sport 10 Croatia">
+<title>Najava programa</title>
+<desc>Najava programa</desc>
 </programme>
 <programme start="20261206231000 +0000" stop="20261207004000 +0000" channel="SPORT KLUB 1 Croatia">
 <title>Španjolska košarka: Real Madrid - Andorra</title>
