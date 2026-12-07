@@ -1,9 +1,9 @@
 name: ProcesaOpenEPGs
 
 on:
-  schedule:
-    - cron: '45 3 * * *'
-    - cron: '27 15 * * *'
+  #schedule:
+    #- cron: '45 3 * * *'
+    #- cron: '27 15 * * *'
   workflow_dispatch:
 
 permissions:
