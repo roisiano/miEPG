@@ -1,9 +1,9 @@
 name: Descargar epg_ripper_FR1.xml.gz.yml
 
 on:
-  schedule:
-    - cron: '54 3 * * *'  # Ejecuta a las 5:45 AM cada día.
-    - cron: '42 15 * * *' # Ejecuta a las 6:45 PM cada día.
+  #schedule:
+    #- cron: '54 3 * * *'  # Ejecuta a las 5:45 AM cada día.
+    #- cron: '42 15 * * *' # Ejecuta a las 6:45 PM cada día.
   workflow_dispatch: # Permite ejecutar manualmente el flujo de trabajo.
 
 jobs:
