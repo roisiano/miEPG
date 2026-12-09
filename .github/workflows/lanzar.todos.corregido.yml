@@ -2,8 +2,8 @@ name: Ejecutar todos los workflows
 
 on:
   schedule:
-    - cron: '26 5 * * *'   # Ejecuta a las 05:26 UTC cada día
-    - cron: '02 15 * * *'  # Ejecuta a las 15:02 UTC cada día
+    - cron: '26 3 * * *'   
+    - cron: '52 11 * * *'  
   workflow_dispatch:
 
 permissions:
