@@ -37,11 +37,9 @@ jobs:
               --jq '.[]
                 | select(.state == "active")
                 | select(.path != ".github/workflows/Borrar.xmls.raiz.directorio.yml")
-                | select(.path != ".github/workflows/ejecutar-todos.yml")
-                | select(.path != ".github/workflows/lanzar.todos.corregido.yml")
+                | select(.path != ".github/workflows/Ejecutar.todos.los.workflows.yml")
                 | select(.path != ".github/workflows/fusionar_epg.yml")
                 | select(.path != ".github/workflows/miEPG.yml")
-                | select(.path != ".github/workflows/validar_epg.yml")
                 | .path'
           )
 
