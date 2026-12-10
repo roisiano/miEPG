@@ -1,0 +1,180 @@
+name: Ejecutar todos los workflows
+
+on:
+  schedule:
+    - cron: '26 3 * * *'   
+    - cron: '52 11 * * *'  
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  ejecutar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Lanzar workflows secuencialmente
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -u
+
+          echo "=================================================="
+          echo "Repositorio: $GH_REPO"
+          echo "Inicio: $(date)"
+          echo "=================================================="
+
+          workflows=$(
+            gh workflow list \
+              --repo "$GH_REPO" \
+              --all \
+              --limit 200 \
+              --json name,path,state \
+              --jq '.[]
+                | select(.state == "active")
+                | select(.path != ".github/workflows/Borrar.xmls.raiz.directorio.yml")
+                | select(.path != ".github/workflows/ejecutar-todos.yml")
+                | select(.path != ".github/workflows/lanzar.todos.corregido.yml")
+                | select(.path != ".github/workflows/fusionar_epg.yml")
+                | select(.path != ".github/workflows/miEPG.yml")
+                | select(.path != ".github/workflows/validar_epg.yml")
+                | .path'
+          )
+
+          while IFS= read -r workflow; do
+
+            [ -n "$workflow" ] || continue
+
+            echo
+            echo "=================================================="
+            echo "Lanzando: $workflow"
+            echo "=================================================="
+
+            if gh workflow run "$workflow" \
+              --repo "$GH_REPO" \
+              --ref main; then
+
+              sleep 5
+
+              run_id=$(
+                gh run list \
+                  --repo "$GH_REPO" \
+                  --workflow "$workflow" \
+                  --limit 1 \
+                  --json databaseId \
+                  --jq '.[0].databaseId'
+              )
+
+              run_url="https://github.com/$GH_REPO/actions/runs/$run_id"
+
+              echo "Run ID: $run_id"
+              echo "URL: $run_url"
+              echo
+
+              gh run watch "$run_id" \
+                --repo "$GH_REPO" \
+                || true
+
+              echo
+              echo "---------------- LOGS DE $workflow ----------------"
+
+              gh run view "$run_id" \
+                --repo "$GH_REPO" \
+                --log \
+                || true
+
+              conclusion=$(
+                gh run view "$run_id" \
+                  --repo "$GH_REPO" \
+                  --json conclusion \
+                  --jq '.conclusion'
+              )
+
+              echo
+              echo "Resultado final: $conclusion"
+
+            else
+              echo "ERROR al lanzar: $workflow"
+            fi
+
+          done <<< "$workflows"
+
+          echo
+          echo "=================================================="
+          echo "Lanzando PENÚLTIMO: fusionar_epg.yml"
+          echo "=================================================="
+
+          gh workflow run ".github/workflows/fusionar_epg.yml" \
+            --repo "$GH_REPO" \
+            --ref main
+
+          sleep 5
+
+          fusionar_run_id=$(
+            gh run list \
+              --repo "$GH_REPO" \
+              --workflow "fusionar_epg.yml" \
+              --limit 1 \
+              --json databaseId \
+              --jq '.[0].databaseId'
+          )
+
+          echo "Run ID: $fusionar_run_id"
+          echo "URL: https://github.com/$GH_REPO/actions/runs/$fusionar_run_id"
+
+          gh run watch "$fusionar_run_id" \
+            --repo "$GH_REPO" \
+            || true
+
+          echo
+          echo "---------------- LOGS DE fusionar_epg.yml ----------------"
+
+          gh run view "$fusionar_run_id" \
+            --repo "$GH_REPO" \
+            --log \
+            || true
+
+          echo
+          echo "=================================================="
+          echo "Lanzando ÚLTIMO: miEPG.yml"
+          echo "=================================================="
+
+          gh workflow run ".github/workflows/miEPG.yml" \
+            --repo "$GH_REPO" \
+            --ref main
+
+          sleep 5
+
+          miepg_run_id=$(
+            gh run list \
+              --repo "$GH_REPO" \
+              --workflow "miEPG.yml" \
+              --limit 1 \
+              --json databaseId \
+              --jq '.[0].databaseId'
+          )
+
+          echo "Run ID: $miepg_run_id"
+          echo "URL: https://github.com/$GH_REPO/actions/runs/$miepg_run_id"
+
+          gh run watch "$miepg_run_id" \
+            --repo "$GH_REPO" \
+            || true
+
+          echo
+          echo "---------------- LOGS DE miEPG.yml ----------------"
+
+          gh run view "$miepg_run_id" \
+            --repo "$GH_REPO" \
+            --log \
+            || true
+
+          echo
+          echo "=================================================="
+          echo "TODOS LOS WORKFLOWS HAN FINALIZADO"
+          echo "Fin: $(date)"
+          echo "=================================================="
