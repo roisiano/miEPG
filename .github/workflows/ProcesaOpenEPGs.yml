@@ -1,9 +1,9 @@
 name: ProcesaOpenEPGs
 
 on:
-  #schedule:
-    #- cron: '45 3 * * *'
-    #- cron: '27 15 * * *'
+  # schedule:
+  #   - cron: '45 3 * * *'
+  #   - cron: '27 15 * * *'
   workflow_dispatch:
 
 permissions:
@@ -23,18 +23,24 @@ jobs:
 
           set -e
 
+          MAX_SIZE=99614720   # 95 MB
+
           while IFS= read -r URL
           do
 
             [ -z "$URL" ] && continue
 
             {
+
+              echo "=================================================="
               echo "Procesando: $URL"
+              echo "=================================================="
 
               GZFILE=$(basename "$URL")
               XMLFILE="${GZFILE%.gz}"
 
               wget -q "$URL" -O "$GZFILE"
+
               gunzip -f "$GZFILE"
 
               sed -i 's/<title/\n<title/g' "$XMLFILE"
@@ -43,21 +49,85 @@ jobs:
               sed -i 's/<episode/\n<episode/g' "$XMLFILE"
               sed -i 's#</programme>#\n</programme>#g' "$XMLFILE"
 
-              echo "OK: $URL"
+              size=$(stat -c%s "$XMLFILE")
 
-            } || echo "ERROR procesando $URL, se continúa con la siguiente"
+              echo "Tamaño XML: $size bytes"
+
+              if [ "$size" -gt "$MAX_SIZE" ]; then
+
+                echo "Archivo demasiado grande. Comprimiendo..."
+
+                gzip -9 -f "$XMLFILE"
+
+                gz_size=$(stat -c%s "${XMLFILE}.gz")
+
+                echo "Tamaño comprimido: $gz_size bytes"
+
+                if [ "$gz_size" -gt "$MAX_SIZE" ]; then
+
+                  echo "Incluso comprimido supera el límite."
+                  echo "Se elimina ${XMLFILE}.gz"
+
+                  rm -f "${XMLFILE}.gz"
+
+                else
+
+                  echo "OK: se conservará ${XMLFILE}.gz"
+
+                fi
+
+              else
+
+                echo "OK: se conservará ${XMLFILE}"
+
+              fi
+
+              echo "Finalizado: $URL"
+
+            } || {
+
+              echo "ERROR procesando $URL"
+              echo "Se continúa con la siguiente EPG"
+
+            }
 
           done < OpenEPGacambiar.txt
 
       - name: Commit
+        shell: bash
         run: |
 
           git config --global user.email "actions@github.com"
           git config --global user.name "GitHub Actions"
 
-          git add *.xml
+          MAX_SIZE=99614720
 
-          git diff --cached --quiet || \
-          git commit -m "Actualización automática EPG"
+          for f in *.xml *.xml.gz; do
 
-          git push
+            [ -f "$f" ] || continue
+
+            size=$(stat -c%s "$f")
+
+            if [ "$size" -gt "$MAX_SIZE" ]; then
+
+              echo "Se omite $f ($size bytes)"
+              continue
+
+            fi
+
+            echo "Añadiendo: $f"
+            git add "$f"
+
+          done
+
+          if git diff --cached --quiet; then
+
+            echo "No hay cambios para commit"
+
+          else
+
+            git commit -m "Actualización automática EPG"
+            git push
+
+          fi
+
