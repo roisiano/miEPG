@@ -93,6 +93,18 @@ jobs:
 
           done < OpenEPGacambiar.txt
 
+      - name: Eliminar XML.GZ vacíos
+        shell: bash
+        run: |
+
+          echo "Buscando .xml.gz de 0 bytes..."
+
+          find . -maxdepth 1 -type f -name "*.xml.gz" -size 0c -print | while read -r f
+          do
+            echo "Eliminando: $f"
+            git rm -f "$f" 2>/dev/null || rm -f "$f"
+          done
+
       - name: Commit
         shell: bash
         run: |
